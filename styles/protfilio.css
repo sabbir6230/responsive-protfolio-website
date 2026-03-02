@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.roboto-font {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/* shared style */
+.font-primary {
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.font-secondery {
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+body {
+    max-width: 1920px;
+    padding: 0 100px;
+    background-color: ;
+}
