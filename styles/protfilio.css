@@ -35,6 +35,15 @@ body {
 .flex {
     display: flex;
 }
+main {
+    padding: 0 100px;
+    background-color: #210C49;
+}
+
+::selection {
+    background-color: #fff;
+    color: tomato;
+}
 
 /* header style */
 header {
@@ -151,9 +160,39 @@ header {
     margin-bottom: 20px;
 }
 
+/* about section style */
+.about {
+    padding: 100px 0;
+}
+.about-container {
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+.about-image img {
+    width: 100%;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.7s;
+}
+.about-image img:hover {
+    box-shadow: 0px 0px 80px 20px #04E6CF;
+}
+.about-me {
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
 
-
-
+.about-content hr {
+    border: 1px solid #04E6CF;
+    margin: 30px 0;
+}
+.about-description {
+    line-height: 28px;
+    margin-top: 30px;
+}
 
 
 
@@ -166,13 +205,14 @@ header {
 
 /* responsive small device */
 @media screen and (max-width: 576px) {
-    header {
+    header, main {
         padding: 0 20px;
     }
     .nav-container,
     .nav-menu-container,
     .banner-container,
-    .banner-icon {
+    .banner-icon,
+    .about-container {
         flex-direction: column;
     }
     .logo{
@@ -187,6 +227,7 @@ header {
         text-align: center;
     }
     .banner-icon a{
+        text-align: center;
         padding: 0;
         border: none;
     }
