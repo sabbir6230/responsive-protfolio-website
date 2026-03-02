@@ -1,17 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>responsive protfolio website</title>
+    <!-- font awesome icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
     <link rel="stylesheet" href="styles/protfilio.css">
     <link rel="shortcut icon" href="./img/nafiul/fav-icon.jpg" type="image/x-icon">
 </head>
-<body class="font-secondery">
+
+<body class="roboto-font">
     <header>
-        <nav class="nav-container">
-            <h2 class="loago">SABBIR</h2>
-            <ul class="nav-menu-container">
+        <nav class="nav-container flex">
+            <h2 class="logo font-secondery">SA<span>BB</span>IR</h2>
+            <ul class="nav-menu-container flex">
                 <li><a href="#">Home</a></li>
                 <li><a href="#">About</a></li>
                 <li><a href="#">Education</a></li>
@@ -20,6 +28,25 @@
                 <li><a href="#">Contact</a></li>
             </ul>
         </nav>
+        <section class="banner">
+            <div class="banner-container flex">
+                <div class="banner-content">
+                    <h3 class="welcome-sms">Welcome to Sabbir.com</h3>
+                    <h2 class="banner-title">Sabbir <span>Hasan</span></h2>
+                    <p class="banner-description">I'm a professional web designer from Bangladesh</p>
+                    <div class="banner-icon flex">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="banner-image">
+                    <img src="./img/sabbir.jpg" alt="">
+                </div>
+            </div>
+        </section>
     </header>
     <main>
 
@@ -28,4 +55,5 @@
 
     </footer>
 </body>
+
 </html>
